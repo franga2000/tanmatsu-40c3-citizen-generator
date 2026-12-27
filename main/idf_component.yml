@@ -1,0 +1,7 @@
+dependencies:
+  idf: ">=6.0.2"
+  badgeteam/badge-bsp:
+    version: "*"
+    override_path: "../why2025-tanmatsu/components/badge-bsp"
+  robotman2412/pax-gfx: "=2.2.2"
+  robotman2412/pax-codecs: "=1.0.1"
